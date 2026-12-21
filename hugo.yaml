@@ -1,0 +1,27 @@
+baseURL: https://zach-kidwell.github.io/PersonalWebsite/
+languageCode: en-us
+title: Zach L. Kidwell
+theme: PaperMod
+disableKinds: [taxonomy, term]
+menu:
+  main:
+    - name: projects
+      pageRef: /projects
+      weight: 1
+    - name: about
+      pageRef: /about
+      weight: 2
+params:
+  defaultTheme: auto
+  hideMeta: true
+  homeInfoParams:
+    Title: Hello, I’m Zach.
+    Content: I’m pursuing a master’s degree in computer science at the University of Texas at Austin. My interests include algorithms, machine learning, mechanistic interpretability, and reinforcement learning.
+  socialIcons:
+    - name: github
+      url: https://github.com/zach-kidwell
+    - name: linkedin
+      url: https://www.linkedin.com/in/zach-kidweii/
+    - name: email
+      url: mailto:zachk@utexas.edu
+

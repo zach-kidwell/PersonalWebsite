@@ -1,0 +1,7 @@
+.home-info { min-height: 0; margin: 48px 0 42px; }
+.home-info .entry-content { font-size: 17px; line-height: 1.65; }
+.post-entry .entry-content { font-size: 16px; line-height: 1.55; }
+@media (max-width: 600px) {
+  .home-info { margin: 28px 0; }
+  .logo a { font-size: 20px; }
+}
